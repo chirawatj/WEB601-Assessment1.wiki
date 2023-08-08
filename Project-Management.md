@@ -22,4 +22,4 @@ The version control of this project will be managed through the use of Git and G
 
 This project will be contributed on equally. The upcoming tasks will be discussed as a team, broken down into manageable tasks, then assigned in a way which is fair and agreed upon by both group members.
 
-The group has decided that Microsoft Teams will be the most reliable method for communication. A direct message channel has been created for this.
+The group has decided that Microsoft Teams will be the most reliable method for communication. A direct message channel has been created for this. We will also use discussions tab to record main communication updates.
