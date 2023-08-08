@@ -1,6 +1,6 @@
 Meetings were made in person to plan the next chunk of work. Assisted by digital communication outside of class. More detail on tasks can be found in the linked project.
 
-# 28/7
+# 28/7/23
 
 Discuss setting up the repository and front end designs.
 
