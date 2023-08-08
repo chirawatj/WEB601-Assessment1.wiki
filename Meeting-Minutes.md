@@ -1,0 +1,30 @@
+Meetings were made in person to plan the next chunk of work. Assisted by digital communication outside of class. More detail on tasks can be found in the linked project.
+
+# 28/7
+
+Discuss setting up the repository and front end designs.
+
+To do:
+- Jay to build HTML from design draft
+- Both to write wiki pages
+<br>
+
+# 2/8/23
+
+Update on front end and wiki.
+
+To do:
+- Jayden to write css
+- Both add more wiki pages
+<br>
+
+# 9/8/23
+
+Discussion of API integration and finishing off front end.
+
+To do:
+- Finish integrating base API code
+- Add more html and css to blogs
+- Wiki updates
+
+<br>
