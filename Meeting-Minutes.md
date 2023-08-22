@@ -2,6 +2,7 @@ Written by Jayden<br>
 Checked by Jay<br>
 
 Meetings were made in person to plan the next chunk of work. Assisted by digital communication outside of class. More detail on tasks can be found in the linked project.
+<br><br>
 
 # 28/7/23
 
