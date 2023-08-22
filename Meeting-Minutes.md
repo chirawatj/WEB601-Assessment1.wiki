@@ -29,5 +29,14 @@ To do:
 - Finish integrating base API code
 - Add more html and css to blogs
 - Wiki updates
+<br>
 
+# 23/8/23
+
+Discussion of API integration and finishing off front end.
+
+To do:
+- Tidy off comment layout (html/css)
+- Add comments to express JS files (main branch)
+- Set up nav routes in express
 <br>
