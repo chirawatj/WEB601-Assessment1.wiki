@@ -41,3 +41,13 @@ To do:
 - Add comments to express JS files (main branch)
 - Set up nav routes in express
 <br>
+
+# 30/8/23
+
+Plan building the API and documentation report.
+
+To do:
+- Both to write up documentation
+- Jay to build create, update and delete methods
+- Jayden to build read method and database
+<br>
