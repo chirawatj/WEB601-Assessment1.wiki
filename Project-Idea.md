@@ -8,7 +8,7 @@ In this project, we decided to create a comment section for a blog website. The 
 
 # CRUD
 
-C - Create new comments
-R - Read comment details
-U - Update comment
-D - Delete comment
+C - Create new comments<br>
+R - Read comment details<br>
+U - Update comment<br>
+D - Delete comment<br>
