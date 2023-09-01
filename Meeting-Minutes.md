@@ -51,3 +51,14 @@ To do:
 - Jay to build create, update and delete methods
 - Jayden to build read method and database
 <br>
+
+# 1/9/23
+
+Discuss completion of API and writing documentation report.
+
+To do:
+- Jayden update on API & database work
+- Jay to build create, update methods
+- Both to write up documentation
+- Presentation planning Wednesday
+<br>
